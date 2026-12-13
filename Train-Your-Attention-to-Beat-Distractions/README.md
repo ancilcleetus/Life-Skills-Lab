@@ -1,4 +1,4 @@
-# **Train Your Attention to Beat Distractions**
+# **Train Your Attention to Beat Distractions — Learning Path**
 
 Master your focus by decoding the attention economy and brain science. Audit your distraction patterns, eliminate the high cost of task-switching, and outsmart smartphone design. Build a goal-aligned plan to reclaim your attention and achieve what matters most.
 
